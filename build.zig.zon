@@ -1,0 +1,12 @@
+.{
+    .name = .async_io_guide,
+    .version = "0.0.0",
+    .fingerprint = 0xa8133dcb7abe1a8b,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "examples",
+    },
+}
